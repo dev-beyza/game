@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Strike — Uzay Savaşı</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="ui">
+      <div class="hud-row">
+        <span id="score">SKOR: 0</span>
+        <span id="wave">DALGA: 1</span>
+        <span id="lives">CAN: ███</span>
+      </div>
+      <p id="hint">WASD · hareket &nbsp;|&nbsp; SPACE · ateş &nbsp;|&nbsp; P · duraklat</p>
+    </div>
+    <div id="overlay">
+      <div class="panel">
+        <h1>NOVA STRIKE</h1>
+        <p>Yeni nesil savaş geminle uzaylı istilasını durdur.</p>
+        <button id="start-btn">GÖREVİ BAŞLAT</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/game.js"></script>
+</body>
+</html>
